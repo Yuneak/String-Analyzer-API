@@ -1,0 +1,16 @@
+{
+  "name": "string-analyzer-api",
+  "version": "1.0.0",
+  "description": "An API that analyzes text strings to compute properties like length, palindrome status, unique characters, and frequency maps, with support for natural language filtering.",
+  "license": "MIT",
+  "author": "Richard Eze",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
